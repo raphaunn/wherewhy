@@ -1,0 +1,28 @@
+﻿field,unit,definition,limitation
+road_length_m,m,Sum of mapped line lengths clipped to cell,Parallel mapped lines may coexist; not flow or street count
+road_density_km_km2,km/km2,Mapped line length / effective cell area,"Not flow, capacity or walkability"
+ped_priority_length_m,m,Sum of mapped line lengths clipped to cell,Parallel mapped lines may coexist; not flow or street count
+ped_priority_density_km_km2,km/km2,Mapped line length / effective cell area,"Not flow, capacity or walkability"
+walk_candidate_length_m,m,Sum of mapped line lengths clipped to cell,Parallel mapped lines may coexist; not flow or street count
+walk_candidate_density_km_km2,km/km2,Mapped line length / effective cell area,"Not flow, capacity or walkability"
+steps_length_m,m,Sum of mapped line lengths clipped to cell,Parallel mapped lines may coexist; not flow or street count
+steps_density_km_km2,km/km2,Mapped line length / effective cell area,"Not flow, capacity or walkability"
+major_road_length_m,m,Sum of mapped line lengths clipped to cell,Parallel mapped lines may coexist; not flow or street count
+major_road_density_km_km2,km/km2,Mapped line length / effective cell area,"Not flow, capacity or walkability"
+rail_length_m,m,Sum of mapped line lengths clipped to cell,Parallel mapped lines may coexist; not flow or street count
+rail_density_km_km2,km/km2,Mapped line length / effective cell area,"Not flow, capacity or walkability"
+anchor_x,m,Existing evaluation point easting,EPSG:3763
+anchor_y,m,Existing evaluation point northing,EPSG:3763
+anchor_method,text,Existing evaluation point method,Inherited from proximity layer
+walk_snap_m,m,Straight-line connector to nearest eligible surface segment <=50 m,Connector not verified traversable
+walk_status,text,snapped or no_snap,No snap = unavailable network estimates
+walk_component_nodes,count,Vertices in connected component of attached edge,Dependent on mapping and topology; not street connectivity index
+walk_food_service_nearest_m,m,"Shortest modelled distance to attached mapped target, <=1000 m",Includes straight-line origin and destination connectors; experimental; NULL nearest = censored/unreachable or no snap; counts NULL if no snap
+walk_food_service_r300_n,count,Distinct attached target IDs reachable within 300 m,Includes straight-line origin and destination connectors; experimental; NULL nearest = censored/unreachable or no snap; counts NULL if no snap
+walk_food_service_r600_n,count,Distinct attached target IDs reachable within 600 m,Includes straight-line origin and destination connectors; experimental; NULL nearest = censored/unreachable or no snap; counts NULL if no snap
+walk_education_nearest_m,m,"Shortest modelled distance to attached mapped target, <=1000 m",Includes straight-line origin and destination connectors; experimental; NULL nearest = censored/unreachable or no snap; counts NULL if no snap
+walk_education_r300_n,count,Distinct attached target IDs reachable within 300 m,Includes straight-line origin and destination connectors; experimental; NULL nearest = censored/unreachable or no snap; counts NULL if no snap
+walk_education_r600_n,count,Distinct attached target IDs reachable within 600 m,Includes straight-line origin and destination connectors; experimental; NULL nearest = censored/unreachable or no snap; counts NULL if no snap
+walk_public_transport_nearest_m,m,"Shortest modelled distance to attached mapped target, <=1000 m",Includes straight-line origin and destination connectors; experimental; NULL nearest = censored/unreachable or no snap; counts NULL if no snap
+walk_public_transport_r300_n,count,Distinct attached target IDs reachable within 300 m,Includes straight-line origin and destination connectors; experimental; NULL nearest = censored/unreachable or no snap; counts NULL if no snap
+walk_public_transport_r600_n,count,Distinct attached target IDs reachable within 600 m,Includes straight-line origin and destination connectors; experimental; NULL nearest = censored/unreachable or no snap; counts NULL if no snap

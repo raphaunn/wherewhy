@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "briefing_id": "demo_01_v01",
+  "status": "internal_experimental_not_client_validated",
+  "allowed": [
+    {"group": "dimensions", "first": "audience_weight", "label": "Audience Fit", "other_label": "Contact Opportunity", "min_pct": 20, "max_pct": 80},
+    {"group": "audiences", "first": "young", "label": "Young residents", "other_label": "Adult residents", "min_pct": 50, "max_pct": 90},
+    {"group": "contact_criteria", "first": "poi_f_food_service_pt_r600_n", "label": "Food service", "other_label": "Public transport", "min_pct": 25, "max_pct": 75}
+  ]
+}

@@ -1,0 +1,16 @@
+﻿file,layer,features,crs,invalid_geometries,empty_geometries,intersect_context_2km,intersect_study_area,null_fclass,repeated_osm_id_beyond_first
+ww_lisboa_base.gpkg,ww_lisboa_base,0,EPSG:3763,0,0,0,0,,
+ww_lisboa_base.gpkg,study_area,1,EPSG:3763,0,0,1,1,,
+ww_lisboa_base.gpkg,admin_parishes,24,EPSG:3763,0,0,24,24,,
+ww_lisboa_base.gpkg,census_subsections_2021,2822,EPSG:3763,0,0,2822,2822,,
+ww_lisboa_osm.gpkg,osm_pois_points,22508,OGC:CRS84,0,0,22508,18630,0,96
+ww_lisboa_osm.gpkg,osm_pois_polygons,6522,OGC:CRS84,0,0,6522,4752,0,137
+ww_lisboa_osm.gpkg,osm_transport_points,3997,OGC:CRS84,0,0,3997,2513,0,1
+ww_lisboa_osm.gpkg,osm_transport_polygons,96,OGC:CRS84,0,0,96,81,0,1
+ww_lisboa_osm.gpkg,osm_traffic_points,19812,OGC:CRS84,0,0,19812,15264,0,3
+ww_lisboa_osm.gpkg,osm_traffic_polygons,4684,OGC:CRS84,0,0,4684,3797,0,0
+ww_lisboa_osm.gpkg,osm_roads,68758,OGC:CRS84,0,0,68758,49298,0,0
+ww_lisboa_osm.gpkg,osm_railways,1308,OGC:CRS84,0,0,1308,1142,0,0
+ww_lisboa_osm.gpkg,osm_buildings,80637,OGC:CRS84,0,0,80637,53837,0,0
+ww_lisboa_osm.gpkg,osm_landuse,7293,OGC:CRS84,0,0,7293,4527,0,17
+ww_lisboa_osm.gpkg,osm_water,462,OGC:CRS84,0,0,462,333,0,0

@@ -1,0 +1,57 @@
+﻿resolution_m,metric,value,notes
+all,graph_nodes,273431,
+all,graph_segments,304480,
+all,graph_components,1149,
+all,largest_component_nodes,251163,
+all,grade_endpoint_transitions,3193,
+all,road_municipal_length_m,3404552.924016012,Sum of mapped line lengths; no union
+all,ped_priority_municipal_length_m,1270332.3115305628,Sum of mapped line lengths; no union
+all,walk_candidate_municipal_length_m,3099412.309958336,Sum of mapped line lengths; no union
+all,steps_municipal_length_m,46569.1756577382,Sum of mapped line lengths; no union
+all,major_road_municipal_length_m,327386.7362742025,Sum of mapped line lengths; no union
+all,rail_municipal_length_m,329639.14571958565,Sum of mapped line lengths; no union
+all,food_service_target_ids,5064,
+all,food_service_snapped_ids,5051,
+all,food_service_snap_share,0.9974328593996841,
+all,education_target_ids,316,
+all,education_snapped_ids,313,
+all,education_snap_share,0.990506329113924,
+all,public_transport_target_ids,3926,
+all,public_transport_snapped_ids,3922,
+all,public_transport_snap_share,0.9989811512990321,
+250,road_length_m,3404552.924016048,municipal reference=3404552.924016012; difference=3.632158041000366e-08
+250,ped_priority_length_m,1270332.311530566,municipal reference=1270332.3115305628; difference=3.259629011154175e-09
+250,walk_candidate_length_m,3099412.3099583685,municipal reference=3099412.309958336; difference=3.259629011154175e-08
+250,steps_length_m,46569.17565773811,municipal reference=46569.1756577382; difference=-8.731149137020111e-11
+250,major_road_length_m,327386.73627420265,municipal reference=327386.7362742025; difference=1.1641532182693481e-10
+250,rail_length_m,329639.1457195859,municipal reference=329639.14571958565; difference=2.3283064365386963e-10
+250,anchor_no_snap,385,
+250,anchor_snapped,1343,
+250,max_anchor_snap_m,49.95928854382835,
+250,food_service_nearest_null,508,
+250,food_service_r300_sum,7780,Not a conservation quantity
+250,food_service_r600_sum,35417,Not a conservation quantity
+250,education_nearest_null,728,
+250,education_r300_sum,334,Not a conservation quantity
+250,education_r600_sum,1725,Not a conservation quantity
+250,public_transport_nearest_null,429,
+250,public_transport_r300_sum,4173,Not a conservation quantity
+250,public_transport_r600_sum,18672,Not a conservation quantity
+125,road_length_m,3404552.9240160403,municipal reference=3404552.924016012; difference=2.8405338525772095e-08
+125,ped_priority_length_m,1270332.311530566,municipal reference=1270332.3115305628; difference=3.259629011154175e-09
+125,walk_candidate_length_m,3099412.309958364,municipal reference=3099412.309958336; difference=2.7939677238464355e-08
+125,steps_length_m,46569.17565773818,municipal reference=46569.1756577382; difference=-1.4551915228366852e-11
+125,major_road_length_m,327386.73627420346,municipal reference=327386.7362742025; difference=9.313225746154785e-10
+125,rail_length_m,329639.14571958565,municipal reference=329639.14571958565; difference=0.0
+125,anchor_no_snap,1379,
+125,anchor_snapped,5269,
+125,max_anchor_snap_m,49.91916779122376,
+125,food_service_nearest_null,1906,
+125,food_service_r300_sum,30408,Not a conservation quantity
+125,food_service_r600_sum,138814,Not a conservation quantity
+125,education_nearest_null,2759,
+125,education_r300_sum,1367,Not a conservation quantity
+125,education_r600_sum,6722,Not a conservation quantity
+125,public_transport_nearest_null,1591,
+125,public_transport_r300_sum,16188,Not a conservation quantity
+125,public_transport_r600_sum,72554,Not a conservation quantity

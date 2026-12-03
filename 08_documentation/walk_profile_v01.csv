@@ -1,0 +1,27 @@
+﻿fclass,source_records,walk_candidate,ped_priority,major_road,notes
+cycleway,910,0,0,0,Provisional classification; access and sidewalk tags unavailable
+footway,27061,1,1,0,Provisional classification; access and sidewalk tags unavailable
+living_street,316,1,1,0,Provisional classification; access and sidewalk tags unavailable
+motorway,183,0,0,1,Provisional classification; access and sidewalk tags unavailable
+motorway_link,260,0,0,1,Provisional classification; access and sidewalk tags unavailable
+path,1473,1,0,0,Provisional classification; access and sidewalk tags unavailable
+pedestrian,1475,1,1,0,Provisional classification; access and sidewalk tags unavailable
+primary,1809,1,0,1,Provisional classification; access and sidewalk tags unavailable
+primary_link,376,1,0,1,Provisional classification; access and sidewalk tags unavailable
+residential,12234,1,0,0,Provisional classification; access and sidewalk tags unavailable
+secondary,1805,1,0,0,Provisional classification; access and sidewalk tags unavailable
+secondary_link,219,1,0,0,Provisional classification; access and sidewalk tags unavailable
+service,10075,1,0,0,Provisional classification; access and sidewalk tags unavailable
+steps,4361,1,1,0,Provisional classification; access and sidewalk tags unavailable
+tertiary,3351,1,0,0,Provisional classification; access and sidewalk tags unavailable
+tertiary_link,213,1,0,0,Provisional classification; access and sidewalk tags unavailable
+track,531,1,0,0,Provisional classification; access and sidewalk tags unavailable
+track_grade1,24,1,0,0,Provisional classification; access and sidewalk tags unavailable
+track_grade2,16,1,0,0,Provisional classification; access and sidewalk tags unavailable
+track_grade3,8,1,0,0,Provisional classification; access and sidewalk tags unavailable
+track_grade4,16,1,0,0,Provisional classification; access and sidewalk tags unavailable
+track_grade5,7,1,0,0,Provisional classification; access and sidewalk tags unavailable
+trunk,944,0,0,1,Provisional classification; access and sidewalk tags unavailable
+trunk_link,746,0,0,1,Provisional classification; access and sidewalk tags unavailable
+unclassified,343,1,0,0,Provisional classification; access and sidewalk tags unavailable
+unknown,2,0,0,0,Provisional classification; access and sidewalk tags unavailable

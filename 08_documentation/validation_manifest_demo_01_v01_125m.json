@@ -1,0 +1,43 @@
+{
+  "assessment_manifest_sha256": "2c22c40130551ba61c80dceb50b968fde204af5134da5e0b3bfe8d5d02e4edcd",
+  "policy": {
+    "schema_version": 1,
+    "briefing_id": "demo_01_v01",
+    "status": "internal_experimental_not_client_validated",
+    "allowed": [
+      {
+        "group": "dimensions",
+        "first": "audience_weight",
+        "label": "Audience Fit",
+        "other_label": "Contact Opportunity",
+        "min_pct": 20,
+        "max_pct": 80
+      },
+      {
+        "group": "audiences",
+        "first": "young",
+        "label": "Young residents",
+        "other_label": "Adult residents",
+        "min_pct": 50,
+        "max_pct": 90
+      },
+      {
+        "group": "contact_criteria",
+        "first": "poi_f_food_service_pt_r600_n",
+        "label": "Food service",
+        "other_label": "Public transport",
+        "min_pct": 25,
+        "max_pct": 75
+      }
+    ]
+  },
+  "top_fraction": 0.1,
+  "threshold_factors": [
+    0.8,
+    1.2
+  ],
+  "small_zone_flag_m2": 50000,
+  "scored_n": 6648,
+  "unscored_n": 0,
+  "notes": "Exploratory; no efficacy or feasibility validation. Top ties by grid_id. Frequency is fraction of designed tests, not probability."
+}

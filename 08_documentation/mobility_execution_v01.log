@@ -1,0 +1,141 @@
+[2026-12-02 17:55:47] START RUN: project=D:/Where&Why/09_qgis/wherewhy_lisboa_v01.qgz
+[2026-12-02 17:55:47] Checking input files and existing outputs...
+[2026-12-02 17:55:47] Loading layer: study_area
+[2026-12-02 17:55:47] Loading layer: osm_roads
+[2026-12-02 17:55:48] Loading layer: osm_railways
+[2026-12-02 17:55:48] Reading road geometries: 68758 records
+[2026-12-02 17:55:50] road: 5000/68758 records
+[2026-12-02 17:55:50] road: 10000/68758 records
+[2026-12-02 17:55:50] road: 15000/68758 records
+[2026-12-02 17:55:51] road: 20000/68758 records
+[2026-12-02 17:55:51] road: 25000/68758 records
+[2026-12-02 17:55:51] road: 30000/68758 records
+[2026-12-02 17:55:51] road: 35000/68758 records
+[2026-12-02 17:55:52] road: 40000/68758 records
+[2026-12-02 17:55:52] road: 45000/68758 records
+[2026-12-02 17:55:52] road: 50000/68758 records
+[2026-12-02 17:55:52] road: 55000/68758 records
+[2026-12-02 17:55:53] road: 60000/68758 records
+[2026-12-02 17:55:53] road: 65000/68758 records
+[2026-12-02 17:55:53] Reading rail geometries: 1308 records
+[2026-12-02 17:55:53] Finalizing graph topology and connected components...
+[2026-12-02 17:55:54] GRAPH: 273431 nodes; 304480 segments; 1149 components
+[2026-12-02 17:55:54] Calculating municipal line-length references...
+[2026-12-02 17:55:59] Municipal line-length references calculated.
+[2026-12-02 17:55:59] Loading layer: functional_pois_points_v01
+[2026-12-02 17:55:59] Associating target points: functional_pois_points_v01
+[2026-12-02 17:56:00] Loading layer: functional_transport_points_v01
+[2026-12-02 17:56:00] Associating target points: functional_transport_points_v01
+[2026-12-02 17:56:01] TARGET food_service: 5051/5064 snapped
+[2026-12-02 17:56:01] TARGET education: 313/316 snapped
+[2026-12-02 17:56:01] TARGET public_transport: 3922/3926 snapped
+[2026-12-02 17:56:01] Preparing 250m grid: 1728 cells
+[2026-12-02 17:56:01] Loading layer: functional_presence_grid_250m_v01
+[2026-12-02 17:56:01] 250m: 1/1728 cells
+[2026-12-02 17:56:01] 250m: 100/1728 cells
+[2026-12-02 17:56:01] 250m: 200/1728 cells
+[2026-12-02 17:56:01] 250m: 300/1728 cells
+[2026-12-02 17:56:02] 250m: 400/1728 cells
+[2026-12-02 17:56:02] 250m: 500/1728 cells
+[2026-12-02 17:56:02] 250m: 600/1728 cells
+[2026-12-02 17:56:03] 250m: 700/1728 cells
+[2026-12-02 17:56:03] 250m: 800/1728 cells
+[2026-12-02 17:56:04] 250m: 900/1728 cells
+[2026-12-02 17:56:04] 250m: 1000/1728 cells
+[2026-12-02 17:56:05] 250m: 1100/1728 cells
+[2026-12-02 17:56:05] 250m: 1200/1728 cells
+[2026-12-02 17:56:06] 250m: 1300/1728 cells
+[2026-12-02 17:56:06] 250m: 1400/1728 cells
+[2026-12-02 17:56:06] 250m: 1500/1728 cells
+[2026-12-02 17:56:07] 250m: 1600/1728 cells
+[2026-12-02 17:56:07] 250m: 1700/1728 cells
+[2026-12-02 17:56:07] 250m: 1728/1728 cells
+[2026-12-02 17:56:07] 250m: 1728 cells; Counter({'snapped': 1343, 'no_snap': 385}); length and Euclidean checks passed
+[2026-12-02 17:56:07] Preparing 125m grid: 6648 cells
+[2026-12-02 17:56:07] Loading layer: functional_presence_grid_125m_v01
+[2026-12-02 17:56:07] 125m: 1/6648 cells
+[2026-12-02 17:56:07] 125m: 100/6648 cells
+[2026-12-02 17:56:07] 125m: 200/6648 cells
+[2026-12-02 17:56:07] 125m: 300/6648 cells
+[2026-12-02 17:56:08] 125m: 400/6648 cells
+[2026-12-02 17:56:08] 125m: 500/6648 cells
+[2026-12-02 17:56:08] 125m: 600/6648 cells
+[2026-12-02 17:56:08] 125m: 700/6648 cells
+[2026-12-02 17:56:09] 125m: 800/6648 cells
+[2026-12-02 17:56:09] 125m: 900/6648 cells
+[2026-12-02 17:56:09] 125m: 1000/6648 cells
+[2026-12-02 17:56:09] 125m: 1100/6648 cells
+[2026-12-02 17:56:10] 125m: 1200/6648 cells
+[2026-12-02 17:56:10] 125m: 1300/6648 cells
+[2026-12-02 17:56:10] 125m: 1400/6648 cells
+[2026-12-02 17:56:10] 125m: 1500/6648 cells
+[2026-12-02 17:56:11] 125m: 1600/6648 cells
+[2026-12-02 17:56:11] 125m: 1700/6648 cells
+[2026-12-02 17:56:11] 125m: 1800/6648 cells
+[2026-12-02 17:56:11] 125m: 1900/6648 cells
+[2026-12-02 17:56:11] 125m: 2000/6648 cells
+[2026-12-02 17:56:12] 125m: 2100/6648 cells
+[2026-12-02 17:56:12] 125m: 2200/6648 cells
+[2026-12-02 17:56:12] 125m: 2300/6648 cells
+[2026-12-02 17:56:12] 125m: 2400/6648 cells
+[2026-12-02 17:56:13] 125m: 2500/6648 cells
+[2026-12-02 17:56:13] 125m: 2600/6648 cells
+[2026-12-02 17:56:13] 125m: 2700/6648 cells
+[2026-12-02 17:56:13] 125m: 2800/6648 cells
+[2026-12-02 17:56:14] 125m: 2900/6648 cells
+[2026-12-02 17:56:14] 125m: 3000/6648 cells
+[2026-12-02 17:56:14] 125m: 3100/6648 cells
+[2026-12-02 17:56:15] 125m: 3200/6648 cells
+[2026-12-02 17:56:15] 125m: 3300/6648 cells
+[2026-12-02 17:56:15] 125m: 3400/6648 cells
+[2026-12-02 17:56:16] 125m: 3500/6648 cells
+[2026-12-02 17:56:16] 125m: 3600/6648 cells
+[2026-12-02 17:56:17] 125m: 3700/6648 cells
+[2026-12-02 17:56:17] 125m: 3800/6648 cells
+[2026-12-02 17:56:17] 125m: 3900/6648 cells
+[2026-12-02 17:56:18] 125m: 4000/6648 cells
+[2026-12-02 17:56:18] 125m: 4100/6648 cells
+[2026-12-02 17:56:19] 125m: 4200/6648 cells
+[2026-12-02 17:56:19] 125m: 4300/6648 cells
+[2026-12-02 17:56:20] 125m: 4400/6648 cells
+[2026-12-02 17:56:20] 125m: 4500/6648 cells
+[2026-12-02 17:56:21] 125m: 4600/6648 cells
+[2026-12-02 17:56:21] 125m: 4700/6648 cells
+[2026-12-02 17:56:21] 125m: 4800/6648 cells
+[2026-12-02 17:56:22] 125m: 4900/6648 cells
+[2026-12-02 17:56:22] 125m: 5000/6648 cells
+[2026-12-02 17:56:22] 125m: 5100/6648 cells
+[2026-12-02 17:56:23] 125m: 5200/6648 cells
+[2026-12-02 17:56:23] 125m: 5300/6648 cells
+[2026-12-02 17:56:23] 125m: 5400/6648 cells
+[2026-12-02 17:56:24] 125m: 5500/6648 cells
+[2026-12-02 17:56:24] 125m: 5600/6648 cells
+[2026-12-02 17:56:24] 125m: 5700/6648 cells
+[2026-12-02 17:56:25] 125m: 5800/6648 cells
+[2026-12-02 17:56:25] 125m: 5900/6648 cells
+[2026-12-02 17:56:25] 125m: 6000/6648 cells
+[2026-12-02 17:56:25] 125m: 6100/6648 cells
+[2026-12-02 17:56:26] 125m: 6200/6648 cells
+[2026-12-02 17:56:26] 125m: 6300/6648 cells
+[2026-12-02 17:56:26] 125m: 6400/6648 cells
+[2026-12-02 17:56:26] 125m: 6500/6648 cells
+[2026-12-02 17:56:26] 125m: 6600/6648 cells
+[2026-12-02 17:56:26] 125m: 6648/6648 cells
+[2026-12-02 17:56:26] 125m: 6648 cells; Counter({'snapped': 5269, 'no_snap': 1379}); length and Euclidean checks passed
+[2026-12-02 17:56:27] Both grids passed QA; writing outputs to GeoPackage...
+[2026-12-02 17:56:27] Writing layer: mobility_structure_grid_250m_v01
+[2026-12-02 17:56:27] Loading layer: mobility_structure_grid_250m_v01
+[2026-12-02 17:56:27] SAVED: mobility_structure_grid_250m_v01
+[2026-12-02 17:56:27] Writing layer: mobility_accessibility_grid_250m_v01
+[2026-12-02 17:56:28] Loading layer: mobility_accessibility_grid_250m_v01
+[2026-12-02 17:56:28] SAVED: mobility_accessibility_grid_250m_v01
+[2026-12-02 17:56:28] Writing layer: mobility_structure_grid_125m_v01
+[2026-12-02 17:56:28] Loading layer: mobility_structure_grid_125m_v01
+[2026-12-02 17:56:28] SAVED: mobility_structure_grid_125m_v01
+[2026-12-02 17:56:28] Writing layer: mobility_accessibility_grid_125m_v01
+[2026-12-02 17:56:29] Loading layer: mobility_accessibility_grid_125m_v01
+[2026-12-02 17:56:30] SAVED: mobility_accessibility_grid_125m_v01
+[2026-12-02 17:56:30] SAVED: qa_mobility_accessibility_v01.csv
+[2026-12-02 17:56:30] SAVED: mobility_dictionary_v01.csv
+[2026-12-02 17:56:30] SAVED: walk_profile_v01.csv
+[2026-12-02 17:56:30] SUCCESS: structure and experimental network QA passed for both resolutions.

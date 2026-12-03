@@ -1,0 +1,15 @@
+﻿metric,value
+features,2822.0
+unique_bgri,2822.0
+invalid_geometries,0.0
+empty_geometries,0.0
+zero_population,157.0
+area_min_m2,737.51672071578
+area_p25_m2,6565.913356643839
+area_median_m2,12355.617027371469
+area_p75_m2,24822.1358110559
+area_mean_m2,35455.11119756273
+area_p90_m2,55925.80981037833
+area_p95_m2,101711.97646935795
+area_max_m2,3721477.757703862
+area_total_m2,100054323.79952201

@@ -1,0 +1,145 @@
+﻿fclass,ww_family,ww_family_label,ww_pilot,ww_status,points_context,polygons_context,transport_points_context,transport_polygons_context
+airfield,other_transport,Other Transport Infrastructure,0,provisional,0,0,0,1
+airport,other_transport,Other Transport Infrastructure,0,provisional,0,0,0,2
+apron,other_transport,Other Transport Infrastructure,0,provisional,0,0,0,18
+archaeological,culture,Culture & Heritage,0,provisional,13,13,0,0
+arts_centre,culture,Culture & Heritage,0,provisional,25,12,0,0
+artwork,culture,Culture & Heritage,0,provisional,826,36,0,0
+atm,personal_services,Personal & Commercial Services,0,provisional,358,0,0,0
+attraction,entertainment,Entertainment & Leisure,0,provisional,93,141,0,0
+bakery,food_retail,Food Retail,0,provisional,168,9,0,0
+bank,personal_services,Personal & Commercial Services,0,provisional,333,17,0,0
+bar,food_service,Food & Beverage Service,1,provisional,354,13,0,0
+beauty_shop,personal_services,Personal & Commercial Services,0,provisional,286,32,0,0
+bench,amenities,Public Amenities & Street Furniture,0,provisional,2616,10,0,0
+beverages,food_retail,Food Retail,0,provisional,68,2,0,0
+bicycle_rental,other_transport,Other Transport Infrastructure,0,provisional,204,0,0,0
+bicycle_shop,nonfood_retail,Non-food Retail,0,provisional,40,0,0,0
+biergarten,food_service,Food & Beverage Service,1,provisional,1,0,0,0
+bookshop,nonfood_retail,Non-food Retail,0,provisional,92,9,0,0
+bus_station,public_transport,Public Transport Infrastructure,0,provisional,0,0,1,5
+bus_stop,public_transport,Public Transport Infrastructure,0,provisional,0,0,3656,0
+butcher,food_retail,Food Retail,0,provisional,103,4,0,0
+cafe,food_service,Food & Beverage Service,1,provisional,1348,118,0,0
+camera_surveillance,infrastructure,Technical & Utility Infrastructure,0,provisional,170,0,0,0
+camp_site,hospitality,Accommodation & Tourism Services,0,provisional,0,1,0,0
+car_dealership,nonfood_retail,Non-food Retail,0,provisional,82,17,0,0
+car_rental,personal_services,Personal & Commercial Services,0,provisional,57,6,0,0
+car_wash,personal_services,Personal & Commercial Services,0,provisional,43,23,0,0
+caravan_site,hospitality,Accommodation & Tourism Services,0,provisional,1,1,0,0
+castle,culture,Culture & Heritage,0,provisional,3,211,0,0
+chalet,hospitality,Accommodation & Tourism Services,0,provisional,1,1,0,0
+chemist,nonfood_retail,Non-food Retail,0,provisional,48,5,0,0
+cinema,entertainment,Entertainment & Leisure,0,provisional,13,8,0,0
+clinic,health,Health & Care,0,provisional,229,48,0,0
+clothes,nonfood_retail,Non-food Retail,0,provisional,622,168,0,0
+college,education,Education & Knowledge,0,provisional,11,6,0,0
+comms_tower,infrastructure,Technical & Utility Infrastructure,0,provisional,27,2,0,0
+community_centre,public_services,Public & Institutional Services,0,provisional,43,36,0,0
+computer_shop,nonfood_retail,Non-food Retail,0,provisional,36,3,0,0
+consulate,public_services,Public & Institutional Services,0,provisional,5,1,0,0
+convenience,food_retail,Food Retail,0,provisional,466,18,0,0
+courthouse,public_services,Public & Institutional Services,0,provisional,10,7,0,0
+dentist,health,Health & Care,0,provisional,101,9,0,0
+department_store,nonfood_retail,Non-food Retail,0,provisional,15,3,0,0
+doctors,health,Health & Care,0,provisional,50,1,0,0
+dog_park,public_space,Public & Green Spaces,0,provisional,9,49,0,0
+doityourself,nonfood_retail,Non-food Retail,0,provisional,65,5,0,0
+drinking_water,amenities,Public Amenities & Street Furniture,0,provisional,530,0,0,0
+embassy,public_services,Public & Institutional Services,0,provisional,56,44,0,0
+fast_food,food_service,Food & Beverage Service,1,provisional,291,74,0,0
+ferry_terminal,public_transport,Public Transport Infrastructure,0,provisional,0,0,12,6
+fire_station,public_services,Public & Institutional Services,0,provisional,9,22,0,0
+fitness_centre,sport,Sports & Recreation,0,provisional,122,21,0,0
+florist,nonfood_retail,Non-food Retail,0,provisional,57,13,0,0
+food_court,food_service,Food & Beverage Service,1,provisional,5,5,0,0
+fort,culture,Culture & Heritage,0,provisional,1,7,0,0
+fountain,public_space,Public & Green Spaces,0,provisional,82,212,0,0
+furniture_shop,nonfood_retail,Non-food Retail,0,provisional,60,12,0,0
+garden_centre,nonfood_retail,Non-food Retail,0,provisional,9,0,0,0
+general,nonfood_retail,Non-food Retail,0,provisional,99,1,0,0
+gift_shop,nonfood_retail,Non-food Retail,0,provisional,135,5,0,0
+golf_course,sport,Sports & Recreation,0,provisional,0,3,0,0
+graveyard,cemetery,Cemeteries,0,provisional,1,18,0,0
+greengrocer,food_retail,Food Retail,0,provisional,93,3,0,0
+guesthouse,hospitality,Accommodation & Tourism Services,0,provisional,138,6,0,0
+hairdresser,personal_services,Personal & Commercial Services,0,provisional,655,33,0,0
+helipad,other_transport,Other Transport Infrastructure,0,provisional,0,0,0,12
+hospital,health,Health & Care,0,provisional,11,32,0,0
+hostel,hospitality,Accommodation & Tourism Services,0,provisional,98,13,0,0
+hotel,hospitality,Accommodation & Tourism Services,0,provisional,234,151,0,0
+jeweller,nonfood_retail,Non-food Retail,0,provisional,111,32,0,0
+kindergarten,education,Education & Knowledge,0,provisional,108,115,0,0
+kiosk,retail_complex,Retail Complexes & Markets,0,provisional,80,64,0,0
+laundry,personal_services,Personal & Commercial Services,0,provisional,198,11,0,0
+library,education,Education & Knowledge,0,provisional,69,30,0,0
+lighthouse,infrastructure,Technical & Utility Infrastructure,0,provisional,2,1,0,0
+mall,retail_complex,Retail Complexes & Markets,0,provisional,36,38,0,0
+marketplace,retail_complex,Retail Complexes & Markets,0,provisional,31,38,0,0
+memorial,culture,Culture & Heritage,0,provisional,345,27,0,0
+mobile_phone_shop,nonfood_retail,Non-food Retail,0,provisional,65,18,0,0
+monument,culture,Culture & Heritage,0,provisional,6,13,0,0
+motel,hospitality,Accommodation & Tourism Services,0,provisional,0,1,0,0
+museum,culture,Culture & Heritage,0,provisional,62,55,0,0
+newsagent,nonfood_retail,Non-food Retail,0,provisional,35,15,0,0
+nightclub,entertainment,Entertainment & Leisure,0,provisional,38,2,0,0
+nursing_home,health,Health & Care,0,provisional,0,1,0,0
+observation_tower,infrastructure,Technical & Utility Infrastructure,0,provisional,1,11,0,0
+optician,nonfood_retail,Non-food Retail,0,provisional,125,20,0,0
+outdoor_shop,nonfood_retail,Non-food Retail,0,provisional,4,0,0,0
+park,public_space,Public & Green Spaces,0,provisional,5,539,0,0
+pharmacy,health,Health & Care,0,provisional,370,9,0,0
+picnic_site,public_space,Public & Green Spaces,0,provisional,39,27,0,0
+pitch,sport,Sports & Recreation,0,provisional,17,972,0,0
+playground,public_space,Public & Green Spaces,0,provisional,132,423,0,0
+police,public_services,Public & Institutional Services,0,provisional,41,40,0,0
+post_box,amenities,Public Amenities & Street Furniture,0,provisional,196,0,0,0
+post_office,personal_services,Personal & Commercial Services,0,provisional,70,6,0,0
+prison,public_services,Public & Institutional Services,0,provisional,1,4,0,0
+pub,food_service,Food & Beverage Service,1,provisional,86,2,0,0
+public_building,public_services,Public & Institutional Services,0,provisional,0,17,0,0
+railway_halt,public_transport,Public Transport Infrastructure,0,provisional,0,0,17,0
+railway_station,public_transport,Public Transport Infrastructure,0,provisional,0,0,41,31
+recycling,amenities,Public Amenities & Street Furniture,0,provisional,533,2,0,0
+recycling_clothes,amenities,Public Amenities & Street Furniture,0,provisional,42,0,0,0
+recycling_glass,amenities,Public Amenities & Street Furniture,0,provisional,348,1,0,0
+recycling_metal,amenities,Public Amenities & Street Furniture,0,provisional,0,1,0,0
+recycling_paper,amenities,Public Amenities & Street Furniture,0,provisional,15,1,0,0
+restaurant,food_service,Food & Beverage Service,1,provisional,2979,192,0,0
+ruins,culture,Culture & Heritage,0,provisional,7,16,0,0
+school,education,Education & Knowledge,0,provisional,112,365,0,0
+shelter,amenities,Public Amenities & Street Furniture,0,provisional,29,219,0,0
+shoe_shop,nonfood_retail,Non-food Retail,0,provisional,85,34,0,0
+sports_centre,sport,Sports & Recreation,0,provisional,32,82,0,0
+sports_hall,sport,Sports & Recreation,0,provisional,7,26,0,0
+sports_shop,nonfood_retail,Non-food Retail,0,provisional,19,14,0,0
+stadium,sport,Sports & Recreation,0,provisional,0,21,0,0
+stationery,nonfood_retail,Non-food Retail,0,provisional,92,6,0,0
+supermarket,food_retail,Food Retail,0,provisional,269,73,0,0
+swimming_pool,sport,Sports & Recreation,0,provisional,2,672,0,0
+taxi,other_transport,Other Transport Infrastructure,0,provisional,0,0,70,21
+telephone,amenities,Public Amenities & Street Furniture,0,provisional,71,0,0,0
+theatre,culture,Culture & Heritage,0,provisional,42,43,0,0
+theme_park,entertainment,Entertainment & Leisure,0,provisional,3,1,0,0
+toilet,amenities,Public Amenities & Street Furniture,0,provisional,227,83,0,0
+tourist_info,hospitality,Accommodation & Tourism Services,0,provisional,361,10,0,0
+tower,infrastructure,Technical & Utility Infrastructure,0,provisional,29,141,0,0
+town_hall,public_services,Public & Institutional Services,0,provisional,35,19,0,0
+toy_shop,nonfood_retail,Non-food Retail,0,provisional,17,5,0,0
+track,sport,Sports & Recreation,0,provisional,1,51,0,0
+tram_stop,public_transport,Public Transport Infrastructure,0,provisional,0,0,200,0
+travel_agent,personal_services,Personal & Commercial Services,0,provisional,81,9,0,0
+university,education,Education & Knowledge,0,provisional,16,38,0,0
+vending_machine,amenities,Public Amenities & Street Furniture,0,provisional,196,14,0,0
+vending_parking,amenities,Public Amenities & Street Furniture,0,provisional,2049,0,0,0
+veterinary,personal_services,Personal & Commercial Services,0,provisional,64,3,0,0
+viewpoint,public_space,Public & Green Spaces,0,provisional,108,23,0,0
+waste_basket,amenities,Public Amenities & Street Furniture,0,provisional,603,0,0,0
+wastewater_plant,infrastructure,Technical & Utility Infrastructure,0,provisional,0,5,0,0
+water_tower,infrastructure,Technical & Utility Infrastructure,0,provisional,0,10,0,0
+water_well,infrastructure,Technical & Utility Infrastructure,0,provisional,4,7,0,0
+water_works,infrastructure,Technical & Utility Infrastructure,0,provisional,0,49,0,0
+wayside_cross,culture,Culture & Heritage,0,provisional,19,0,0,0
+wayside_shrine,culture,Culture & Heritage,0,provisional,10,5,0,0
+windmill,culture,Culture & Heritage,0,provisional,7,28,0,0
+zoo,entertainment,Entertainment & Leisure,0,provisional,0,2,0,0

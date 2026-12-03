@@ -1,0 +1,111 @@
+{
+  "config_sha256": "abdce38c8e7f0acc6da8513426e25fc60e4a9796d778941892edc2cf1f549366",
+  "configuration": {
+    "schema_version": 1,
+    "briefing_id": "demo_01_v01",
+    "modality": "A",
+    "status": "synthetic_exploratory_not_client_validated",
+    "study_area": "Lisboa",
+    "resolution_m": 250,
+    "objective": "Pre-select territories for a hypothetical urban cultural or recreational activation, without predefined commercial sites.",
+    "audiences": [
+      {
+        "id": "young",
+        "label": "Residents aged 15–24",
+        "weight": 0.7,
+        "criteria": [
+          {
+            "indicator": "pop_15_24_density_km2",
+            "weight": 1.0,
+            "function": {
+              "type": "increasing_saturation",
+              "low": 0,
+              "high": 1940
+            },
+            "null_policy": "unscored",
+            "rationale": "Estimated residential concentration of the primary age segment; upper breakpoint rounded from 250 m P95."
+          }
+        ]
+      },
+      {
+        "id": "adult",
+        "label": "Residents aged 25–64",
+        "weight": 0.3,
+        "criteria": [
+          {
+            "indicator": "pop_25_64_density_km2",
+            "weight": 1.0,
+            "function": {
+              "type": "increasing_saturation",
+              "low": 0,
+              "high": 10174
+            },
+            "null_policy": "unscored",
+            "rationale": "Estimated residential concentration of the secondary age segment; upper breakpoint rounded from 250 m P95."
+          }
+        ]
+      }
+    ],
+    "contact_criteria": [
+      {
+        "indicator": "poi_f_food_service_pt_r600_n",
+        "weight": 0.5,
+        "function": {
+          "type": "increasing_saturation",
+          "low": 0,
+          "high": 193
+        },
+        "null_policy": "unscored",
+        "rationale": "Mapped nearby food-service activity as an exploratory context proxy, not observed visitors; upper breakpoint from 250 m P95."
+      },
+      {
+        "indicator": "tr_f_public_transport_pt_r600_n",
+        "weight": 0.5,
+        "function": {
+          "type": "increasing_saturation",
+          "low": 0,
+          "high": 58
+        },
+        "null_policy": "unscored",
+        "rationale": "Mapped nearby transport elements, not frequencies, passenger volumes or access; upper breakpoint from 250 m P95."
+      }
+    ],
+    "site_feasibility": {
+      "status": "not_assessed",
+      "hard_constraints": [],
+      "diagnostic_fields": [
+        "coverage_ratio",
+        "building_footprint_share",
+        "land_mapped_share",
+        "water_open_share",
+        "wetland_share",
+        "walk_status"
+      ],
+      "notes": "No inventory, permission or operational feasibility data. Diagnostic fields are not scores or exclusions."
+    },
+    "scenarios": [
+      {
+        "id": "audience_priority",
+        "audience_weight": 0.65,
+        "contact_weight": 0.35
+      },
+      {
+        "id": "contact_priority",
+        "audience_weight": 0.35,
+        "contact_weight": 0.65
+      }
+    ],
+    "limitations": [
+      "Synthetic briefing; weights and saturation thresholds are assumptions, not estimated conversion functions.",
+      "2021 resident estimates do not represent daytime audience.",
+      "OSM records are incomplete and may not correspond to distinct venues.",
+      "No observed footfall, site availability, commercial permission, cost or ROI.",
+      "Scores are relative preference values for this specific configuration; not probabilities or forecasts."
+    ]
+  },
+  "input_layer": "indicator_library_grid_250m_v01",
+  "indicator_catalogue": "indicator_catalogue_v01.csv",
+  "output_layer": "assessment_demo_01_v01_250m",
+  "site_feasibility": "not_assessed",
+  "engine_version": 1
+}

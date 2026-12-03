@@ -1,0 +1,189 @@
+﻿resolution_m,component,field,grid_count,sum_or_count,municipal_reference,difference_m2,null_count,notes
+250,occupation,poi_f_amenities_poly_area_m2,1728,41865.55119709215,41865.551197094566,-2.4156179279088974e-09,,Municipal union area check
+250,occupation,poi_f_cemetery_poly_area_m2,1728,835926.6275566312,835926.6275566395,-8.265487849712372e-09,,Municipal union area check
+250,occupation,poi_f_culture_poly_area_m2,1728,570456.815580995,570456.8155810027,-7.683411240577698e-09,,Municipal union area check
+250,occupation,poi_f_education_poly_area_m2,1728,3628219.490927919,3628219.4909279095,9.313225746154785e-09,,Municipal union area check
+250,occupation,poi_f_entertainment_poly_area_m2,1728,601108.396258142,601108.3962581033,3.864988684654236e-08,,Municipal union area check
+250,occupation,poi_f_food_retail_poly_area_m2,1728,94160.5449471145,94160.54494711578,-1.280568540096283e-09,,Municipal union area check
+250,occupation,poi_f_food_service_poly_area_m2,1728,68409.43426670515,68409.43426670505,1.0186340659856796e-10,,Municipal union area check
+250,occupation,poi_f_health_poly_area_m2,1728,1203613.0747483976,1203613.0747483638,3.3760443329811096e-08,,Municipal union area check
+250,occupation,poi_f_hospitality_poly_area_m2,1728,537790.3336419744,537790.3336419688,5.587935447692871e-09,,Municipal union area check
+250,occupation,poi_f_infrastructure_poly_area_m2,1728,283556.5967329456,283556.59673295094,-5.3551048040390015e-09,,Municipal union area check
+250,occupation,poi_f_nonfood_retail_poly_area_m2,1728,105099.3955291747,105099.3955291823,-7.596099749207497e-09,,Municipal union area check
+250,occupation,poi_f_personal_services_poly_area_m2,1728,30526.687819054154,30526.687819055973,-1.8189894035458565e-09,,Municipal union area check
+250,occupation,poi_f_public_services_poly_area_m2,1728,531297.9256884326,531297.9256884407,-8.032657206058502e-09,,Municipal union area check
+250,occupation,poi_f_public_space_poly_area_m2,1728,7458882.999002306,7458882.999002298,7.450580596923828e-09,,Municipal union area check
+250,occupation,poi_f_retail_complex_poly_area_m2,1728,297603.52889578603,297603.5288957773,8.731149137020111e-09,,Municipal union area check
+250,occupation,poi_f_sport_poly_area_m2,1728,1963362.4754352958,1963362.4754353063,-1.0477378964424133e-08,,Municipal union area check
+250,occupation,tr_f_other_transport_poly_area_m2,1728,3200593.8297169274,3200593.829716861,6.658956408500671e-08,,Municipal union area check
+250,occupation,tr_f_public_transport_poly_area_m2,1728,199146.66876277607,199146.66876279257,-1.650187186896801e-08,,Municipal union area check
+250,proximity,poi_f_amenities_poly_nearest_m,1728,,,,222,min=0.0; max=999.8561896258536
+250,proximity,poi_f_cemetery_poly_nearest_m,1728,,,,1148,min=0.0; max=997.9604180128092
+250,proximity,poi_f_culture_poly_nearest_m,1728,,,,145,min=0.0; max=999.1449171195569
+250,proximity,poi_f_education_poly_nearest_m,1728,,,,115,min=0.0; max=999.5525178594019
+250,proximity,poi_f_entertainment_poly_nearest_m,1728,,,,262,min=0.0; max=997.2635806705193
+250,proximity,poi_f_food_retail_poly_nearest_m,1728,,,,518,min=0.0; max=999.4190933044391
+250,proximity,poi_f_food_service_poly_nearest_m,1728,,,,194,min=0.0; max=999.9085317956248
+250,proximity,poi_f_health_poly_nearest_m,1728,,,,385,min=0.0; max=999.2029683960593
+250,proximity,poi_f_hospitality_poly_nearest_m,1728,,,,558,min=0.0; max=999.4931885917302
+250,proximity,poi_f_infrastructure_poly_nearest_m,1728,,,,250,min=0.0; max=998.4236445441287
+250,proximity,poi_f_nonfood_retail_poly_nearest_m,1728,,,,655,min=0.0; max=999.9066318125946
+250,proximity,poi_f_personal_services_poly_nearest_m,1728,,,,774,min=2.1396505102147443; max=999.3903954003093
+250,proximity,poi_f_public_services_poly_nearest_m,1728,,,,223,min=0.0; max=998.3966279944301
+250,proximity,poi_f_public_space_poly_nearest_m,1728,,,,59,min=0.0; max=999.9928169184267
+250,proximity,poi_f_retail_complex_poly_nearest_m,1728,,,,424,min=0.0; max=999.7659642357398
+250,proximity,poi_f_sport_poly_nearest_m,1728,,,,84,min=0.0; max=999.3119500323344
+250,proximity,poi_f_amenities_pt_nearest_m,1728,,,,25,min=2.157697650946186; max=998.1714227361698
+250,proximity,poi_f_amenities_pt_r300_n,1728,,,,0,min=0; max=171
+250,proximity,poi_f_amenities_pt_r600_n,1728,,,,0,min=0; max=381
+250,proximity,poi_f_cemetery_pt_nearest_m,1728,,,,1678,min=108.95313432601836; max=999.9722925518829
+250,proximity,poi_f_cemetery_pt_r300_n,1728,,,,0,min=0; max=1
+250,proximity,poi_f_cemetery_pt_r600_n,1728,,,,0,min=0; max=1
+250,proximity,poi_f_culture_pt_nearest_m,1728,,,,37,min=5.2219404861967975; max=999.4018653291798
+250,proximity,poi_f_culture_pt_r300_n,1728,,,,0,min=0; max=41
+250,proximity,poi_f_culture_pt_r600_n,1728,,,,0,min=0; max=118
+250,proximity,poi_f_education_pt_nearest_m,1728,,,,190,min=7.674134549392162; max=998.4228014507877
+250,proximity,poi_f_education_pt_r300_n,1728,,,,0,min=0; max=7
+250,proximity,poi_f_education_pt_r600_n,1728,,,,0,min=0; max=16
+250,proximity,poi_f_entertainment_pt_nearest_m,1728,,,,696,min=15.080531908378262; max=997.20713531189
+250,proximity,poi_f_entertainment_pt_r300_n,1728,,,,0,min=0; max=44
+250,proximity,poi_f_entertainment_pt_r600_n,1728,,,,0,min=0; max=44
+250,proximity,poi_f_food_retail_pt_nearest_m,1728,,,,121,min=3.0766652430078785; max=999.2715880790047
+250,proximity,poi_f_food_retail_pt_r300_n,1728,,,,0,min=0; max=40
+250,proximity,poi_f_food_retail_pt_r600_n,1728,,,,0,min=0; max=101
+250,proximity,poi_f_food_service_pt_nearest_m,1728,,,,26,min=0.945458387321671; max=999.6575879955005
+250,proximity,poi_f_food_service_pt_r300_n,1728,,,,0,min=0; max=271
+250,proximity,poi_f_food_service_pt_r600_n,1728,,,,0,min=0; max=760
+250,proximity,poi_f_health_pt_nearest_m,1728,,,,167,min=1.1679906937593472; max=999.2580898083418
+250,proximity,poi_f_health_pt_r300_n,1728,,,,0,min=0; max=36
+250,proximity,poi_f_health_pt_r600_n,1728,,,,0,min=0; max=48
+250,proximity,poi_f_hospitality_pt_nearest_m,1728,,,,133,min=8.463194470946096; max=997.8494757531832
+250,proximity,poi_f_hospitality_pt_r300_n,1728,,,,0,min=0; max=65
+250,proximity,poi_f_hospitality_pt_r600_n,1728,,,,0,min=0; max=148
+250,proximity,poi_f_infrastructure_pt_nearest_m,1728,,,,612,min=3.725121213397638; max=999.5867272575982
+250,proximity,poi_f_infrastructure_pt_r300_n,1728,,,,0,min=0; max=53
+250,proximity,poi_f_infrastructure_pt_r600_n,1728,,,,0,min=0; max=90
+250,proximity,poi_f_nonfood_retail_pt_nearest_m,1728,,,,180,min=4.526591368536439; max=996.9991566106077
+250,proximity,poi_f_nonfood_retail_pt_r300_n,1728,,,,0,min=0; max=193
+250,proximity,poi_f_nonfood_retail_pt_r600_n,1728,,,,0,min=0; max=312
+250,proximity,poi_f_other_transport_pt_nearest_m,1728,,,,266,min=8.70909249483429; max=998.3713040581079
+250,proximity,poi_f_other_transport_pt_r300_n,1728,,,,0,min=0; max=6
+250,proximity,poi_f_other_transport_pt_r600_n,1728,,,,0,min=0; max=15
+250,proximity,poi_f_personal_services_pt_nearest_m,1728,,,,104,min=3.0808320081848763; max=997.809892862305
+250,proximity,poi_f_personal_services_pt_r300_n,1728,,,,0,min=0; max=61
+250,proximity,poi_f_personal_services_pt_r600_n,1728,,,,0,min=0; max=135
+250,proximity,poi_f_public_services_pt_nearest_m,1728,,,,265,min=3.29727183000506; max=997.4849932336872
+250,proximity,poi_f_public_services_pt_r300_n,1728,,,,0,min=0; max=11
+250,proximity,poi_f_public_services_pt_r600_n,1728,,,,0,min=0; max=19
+250,proximity,poi_f_public_space_pt_nearest_m,1728,,,,66,min=6.7170717585339235; max=998.028794263124
+250,proximity,poi_f_public_space_pt_r300_n,1728,,,,0,min=0; max=14
+250,proximity,poi_f_public_space_pt_r600_n,1728,,,,0,min=0; max=28
+250,proximity,poi_f_retail_complex_pt_nearest_m,1728,,,,593,min=17.27281030243176; max=999.5411316695514
+250,proximity,poi_f_retail_complex_pt_r300_n,1728,,,,0,min=0; max=8
+250,proximity,poi_f_retail_complex_pt_r600_n,1728,,,,0,min=0; max=14
+250,proximity,poi_f_sport_pt_nearest_m,1728,,,,411,min=6.7749252465997785; max=999.9494291468025
+250,proximity,poi_f_sport_pt_r300_n,1728,,,,0,min=0; max=6
+250,proximity,poi_f_sport_pt_r600_n,1728,,,,0,min=0; max=13
+250,proximity,tr_f_other_transport_poly_nearest_m,1728,,,,803,min=0.0; max=998.4008496008058
+250,proximity,tr_f_public_transport_poly_nearest_m,1728,,,,809,min=0.0; max=999.9929616411931
+250,proximity,tr_f_other_transport_pt_nearest_m,1728,,,,512,min=22.360140520650187; max=999.1551945930961
+250,proximity,tr_f_other_transport_pt_r300_n,1728,,,,0,min=0; max=2
+250,proximity,tr_f_other_transport_pt_r600_n,1728,,,,0,min=0; max=4
+250,proximity,tr_f_public_transport_pt_nearest_m,1728,,,,23,min=4.3624676738828265; max=999.788095032655
+250,proximity,tr_f_public_transport_pt_r300_n,1728,,,,0,min=0; max=54
+250,proximity,tr_f_public_transport_pt_r600_n,1728,,,,0,min=0; max=86
+250,proximity,anchor_point_on_surface,1728,135,,,,Nominal center outside clipped cell; interior fallback
+125,occupation,poi_f_amenities_poly_area_m2,6648,41865.55119709611,41865.551197094566,1.5425030142068863e-09,,Municipal union area check
+125,occupation,poi_f_cemetery_poly_area_m2,6648,835926.6275566261,835926.6275566395,-1.3387762010097504e-08,,Municipal union area check
+125,occupation,poi_f_culture_poly_area_m2,6648,570456.8155810058,570456.8155810027,3.026798367500305e-09,,Municipal union area check
+125,occupation,poi_f_education_poly_area_m2,6648,3628219.4909278722,3628219.4909279095,-3.725290298461914e-08,,Municipal union area check
+125,occupation,poi_f_entertainment_poly_area_m2,6648,601108.3962581555,601108.3962581033,5.21540641784668e-08,,Municipal union area check
+125,occupation,poi_f_food_retail_poly_area_m2,6648,94160.54494711391,94160.54494711578,-1.862645149230957e-09,,Municipal union area check
+125,occupation,poi_f_food_service_poly_area_m2,6648,68409.43426670734,68409.43426670505,2.2846506908535957e-09,,Municipal union area check
+125,occupation,poi_f_health_poly_area_m2,6648,1203613.074748402,1203613.0747483638,3.818422555923462e-08,,Municipal union area check
+125,occupation,poi_f_hospitality_poly_area_m2,6648,537790.3336419646,537790.3336419688,-4.190951585769653e-09,,Municipal union area check
+125,occupation,poi_f_infrastructure_poly_area_m2,6648,283556.59673294454,283556.59673295094,-6.402842700481415e-09,,Municipal union area check
+125,occupation,poi_f_nonfood_retail_poly_area_m2,6648,105099.39552917698,105099.3955291823,-5.311449058353901e-09,,Municipal union area check
+125,occupation,poi_f_personal_services_poly_area_m2,6648,30526.687819053943,30526.687819055973,-2.029992174357176e-09,,Municipal union area check
+125,occupation,poi_f_public_services_poly_area_m2,6648,531297.9256884402,531297.9256884407,-4.656612873077393e-10,,Municipal union area check
+125,occupation,poi_f_public_space_poly_area_m2,6648,7458882.99900226,7458882.999002298,-3.818422555923462e-08,,Municipal union area check
+125,occupation,poi_f_retail_complex_poly_area_m2,6648,297603.52889578626,297603.5288957773,8.96397978067398e-09,,Municipal union area check
+125,occupation,poi_f_sport_poly_area_m2,6648,1963362.4754353096,1963362.4754353063,3.259629011154175e-09,,Municipal union area check
+125,occupation,tr_f_other_transport_poly_area_m2,6648,3200593.829716908,3200593.829716861,4.7031790018081665e-08,,Municipal union area check
+125,occupation,tr_f_public_transport_poly_area_m2,6648,199146.66876278238,199146.66876279257,-1.0186340659856796e-08,,Municipal union area check
+125,proximity,poi_f_amenities_poly_nearest_m,6648,,,,800,min=0.0; max=999.8561896258536
+125,proximity,poi_f_cemetery_poly_nearest_m,6648,,,,4397,min=0.0; max=999.0437114166575
+125,proximity,poi_f_culture_poly_nearest_m,6648,,,,538,min=0.0; max=999.8475182882752
+125,proximity,poi_f_education_poly_nearest_m,6648,,,,377,min=0.0; max=999.3343099857144
+125,proximity,poi_f_entertainment_poly_nearest_m,6648,,,,940,min=0.0; max=999.6998790231183
+125,proximity,poi_f_food_retail_poly_nearest_m,6648,,,,1959,min=0.0; max=999.9565766502592
+125,proximity,poi_f_food_service_poly_nearest_m,6648,,,,702,min=0.0; max=999.7851949092292
+125,proximity,poi_f_health_poly_nearest_m,6648,,,,1416,min=0.0; max=999.6780229689057
+125,proximity,poi_f_hospitality_poly_nearest_m,6648,,,,2046,min=0.0; max=999.6829730933126
+125,proximity,poi_f_infrastructure_poly_nearest_m,6648,,,,907,min=0.0; max=999.8574655066457
+125,proximity,poi_f_nonfood_retail_poly_nearest_m,6648,,,,2501,min=0.0; max=999.1365151977761
+125,proximity,poi_f_personal_services_poly_nearest_m,6648,,,,2902,min=0.0; max=999.9667193630232
+125,proximity,poi_f_public_services_poly_nearest_m,6648,,,,802,min=0.0; max=998.9823799726045
+125,proximity,poi_f_public_space_poly_nearest_m,6648,,,,194,min=0.0; max=999.9780268207331
+125,proximity,poi_f_retail_complex_poly_nearest_m,6648,,,,1591,min=0.0; max=999.8213022518225
+125,proximity,poi_f_sport_poly_nearest_m,6648,,,,281,min=0.0; max=999.7438747686078
+125,proximity,poi_f_amenities_pt_nearest_m,6648,,,,81,min=0.841478990637487; max=997.1280553141776
+125,proximity,poi_f_amenities_pt_r300_n,6648,,,,0,min=0; max=179
+125,proximity,poi_f_amenities_pt_r600_n,6648,,,,0,min=0; max=388
+125,proximity,poi_f_cemetery_pt_nearest_m,6648,,,,6447,min=33.28364355663527; max=999.7744938458025
+125,proximity,poi_f_cemetery_pt_r300_n,6648,,,,0,min=0; max=1
+125,proximity,poi_f_cemetery_pt_r600_n,6648,,,,0,min=0; max=1
+125,proximity,poi_f_culture_pt_nearest_m,6648,,,,113,min=2.907053978129266; max=999.7727206837817
+125,proximity,poi_f_culture_pt_r300_n,6648,,,,0,min=0; max=54
+125,proximity,poi_f_culture_pt_r600_n,6648,,,,0,min=0; max=122
+125,proximity,poi_f_education_pt_nearest_m,6648,,,,703,min=6.194789657499975; max=999.826449296553
+125,proximity,poi_f_education_pt_r300_n,6648,,,,0,min=0; max=8
+125,proximity,poi_f_education_pt_r600_n,6648,,,,0,min=0; max=17
+125,proximity,poi_f_entertainment_pt_nearest_m,6648,,,,2573,min=3.084211720290947; max=999.9980086496485
+125,proximity,poi_f_entertainment_pt_r300_n,6648,,,,0,min=0; max=44
+125,proximity,poi_f_entertainment_pt_r600_n,6648,,,,0,min=0; max=44
+125,proximity,poi_f_food_retail_pt_nearest_m,6648,,,,437,min=3.3250874865836026; max=998.4349802734037
+125,proximity,poi_f_food_retail_pt_r300_n,6648,,,,0,min=0; max=43
+125,proximity,poi_f_food_retail_pt_r600_n,6648,,,,0,min=0; max=104
+125,proximity,poi_f_food_service_pt_nearest_m,6648,,,,95,min=0.5049684430991643; max=998.108583382572
+125,proximity,poi_f_food_service_pt_r300_n,6648,,,,0,min=0; max=295
+125,proximity,poi_f_food_service_pt_r600_n,6648,,,,0,min=0; max=770
+125,proximity,poi_f_health_pt_nearest_m,6648,,,,589,min=4.1548778918567955; max=999.716790672144
+125,proximity,poi_f_health_pt_r300_n,6648,,,,0,min=0; max=36
+125,proximity,poi_f_health_pt_r600_n,6648,,,,0,min=0; max=50
+125,proximity,poi_f_hospitality_pt_nearest_m,6648,,,,458,min=1.27930878547683; max=999.3035483820248
+125,proximity,poi_f_hospitality_pt_r300_n,6648,,,,0,min=0; max=69
+125,proximity,poi_f_hospitality_pt_r600_n,6648,,,,0,min=0; max=146
+125,proximity,poi_f_infrastructure_pt_nearest_m,6648,,,,2272,min=4.406336344547386; max=999.5255209102653
+125,proximity,poi_f_infrastructure_pt_r300_n,6648,,,,0,min=0; max=60
+125,proximity,poi_f_infrastructure_pt_r600_n,6648,,,,0,min=0; max=90
+125,proximity,poi_f_nonfood_retail_pt_nearest_m,6648,,,,671,min=1.2693993265295438; max=999.0498751682703
+125,proximity,poi_f_nonfood_retail_pt_r300_n,6648,,,,0,min=0; max=216
+125,proximity,poi_f_nonfood_retail_pt_r600_n,6648,,,,0,min=0; max=318
+125,proximity,poi_f_other_transport_pt_nearest_m,6648,,,,970,min=3.1357969890097146; max=999.9596214702467
+125,proximity,poi_f_other_transport_pt_r300_n,6648,,,,0,min=0; max=8
+125,proximity,poi_f_other_transport_pt_r600_n,6648,,,,0,min=0; max=17
+125,proximity,poi_f_personal_services_pt_nearest_m,6648,,,,354,min=1.1752395830487408; max=999.8229937507595
+125,proximity,poi_f_personal_services_pt_r300_n,6648,,,,0,min=0; max=69
+125,proximity,poi_f_personal_services_pt_r600_n,6648,,,,0,min=0; max=142
+125,proximity,poi_f_public_services_pt_nearest_m,6648,,,,989,min=5.69590343064227; max=999.870182542242
+125,proximity,poi_f_public_services_pt_r300_n,6648,,,,0,min=0; max=11
+125,proximity,poi_f_public_services_pt_r600_n,6648,,,,0,min=0; max=21
+125,proximity,poi_f_public_space_pt_nearest_m,6648,,,,205,min=4.638168511727475; max=999.0599915196937
+125,proximity,poi_f_public_space_pt_r300_n,6648,,,,0,min=0; max=14
+125,proximity,poi_f_public_space_pt_r600_n,6648,,,,0,min=0; max=29
+125,proximity,poi_f_retail_complex_pt_nearest_m,6648,,,,2204,min=8.510136487060324; max=999.9123347464963
+125,proximity,poi_f_retail_complex_pt_r300_n,6648,,,,0,min=0; max=8
+125,proximity,poi_f_retail_complex_pt_r600_n,6648,,,,0,min=0; max=14
+125,proximity,poi_f_sport_pt_nearest_m,6648,,,,1536,min=0.9002782306377469; max=999.9806549074364
+125,proximity,poi_f_sport_pt_r300_n,6648,,,,0,min=0; max=7
+125,proximity,poi_f_sport_pt_r600_n,6648,,,,0,min=0; max=14
+125,proximity,tr_f_other_transport_poly_nearest_m,6648,,,,3058,min=0.0; max=999.9831339710432
+125,proximity,tr_f_public_transport_poly_nearest_m,6648,,,,3093,min=0.0; max=999.3862582616362
+125,proximity,tr_f_other_transport_pt_nearest_m,6648,,,,1894,min=10.081027799882591; max=999.9709147513587
+125,proximity,tr_f_other_transport_pt_r300_n,6648,,,,0,min=0; max=3
+125,proximity,tr_f_other_transport_pt_r600_n,6648,,,,0,min=0; max=4
+125,proximity,tr_f_public_transport_pt_nearest_m,6648,,,,67,min=0.7242656053215243; max=997.8264952287202
+125,proximity,tr_f_public_transport_pt_r300_n,6648,,,,0,min=0; max=53
+125,proximity,tr_f_public_transport_pt_r600_n,6648,,,,0,min=0; max=86
+125,proximity,anchor_point_on_surface,6648,247,,,,Nominal center outside clipped cell; interior fallback

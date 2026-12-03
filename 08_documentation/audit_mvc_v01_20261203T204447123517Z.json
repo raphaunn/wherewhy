@@ -1,0 +1,310 @@
+{
+  "scope": "MVC 0.1 candidate: Lisbon modality A demo; read-only stored-value audit",
+  "timestamp_utc": "2026-12-03T20:44:47.123517+00:00",
+  "root": "D:\\Where&Why",
+  "environment": {
+    "python": "3.12.15 (main, Oct  2 2026, 17:29:02) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "sqlite": "3.53.4",
+    "qgis": "3.44.15-Solothurn",
+    "gdal": "GDAL 3.13.3 \"Iowa City\", released 2026/08/13",
+    "proj": "9.8.1"
+  },
+  "checks": [
+    {
+      "check": "catalogue and statistics",
+      "status": "PASS",
+      "detail": {
+        "indicators": 337,
+        "statistics_rows": 674,
+        "blocks": {
+          "residential": 14,
+          "functional_presence": 167,
+          "functional_occupation": 36,
+          "functional_proximity": 75,
+          "mobility_structure": 12,
+          "mobility_accessibility": 9,
+          "territorial_morphology": 24
+        }
+      }
+    },
+    {
+      "check": "integrity ww_lisboa_indicators.gpkg",
+      "status": "PASS",
+      "detail": "ww_lisboa_indicators.gpkg"
+    },
+    {
+      "check": "integrity ww_lisboa_indicator_library.gpkg",
+      "status": "PASS",
+      "detail": "ww_lisboa_indicator_library.gpkg"
+    },
+    {
+      "check": "250m library versus seven source blocks",
+      "status": "PASS",
+      "detail": {
+        "cells": 1728,
+        "matched_indicator_values": 582336,
+        "population": 545795.9994250196
+      }
+    },
+    {
+      "check": "250m assessment integrity",
+      "status": "PASS",
+      "detail": "territorial_assessment_demo_01_v01_250m.gpkg"
+    },
+    {
+      "check": "250m validation integrity",
+      "status": "PASS",
+      "detail": "validation_demo_01_v01_250m.gpkg"
+    },
+    {
+      "check": "250m published assessment reproduction",
+      "status": "PASS",
+      "detail": {
+        "cells": 1728,
+        "scored": 1728,
+        "configuration_sha256": "abdce38c8e7f0acc6da8513426e25fc60e4a9796d778941892edc2cf1f549366"
+      }
+    },
+    {
+      "check": "250m robustness, baselines and zones consistency",
+      "status": "PASS",
+      "detail": {
+        "audience_priority": {
+          "top_cells": 173,
+          "zones": 43,
+          "target_overlap": 131,
+          "selected_area_m2": 10728191.213985
+        },
+        "contact_priority": {
+          "top_cells": 173,
+          "zones": 7,
+          "target_overlap": 68,
+          "selected_area_m2": 10812500.0
+        }
+      }
+    },
+    {
+      "check": "125m library versus seven source blocks",
+      "status": "PASS",
+      "detail": {
+        "cells": 6648,
+        "matched_indicator_values": 2240376,
+        "population": 545795.9994250191
+      }
+    },
+    {
+      "check": "125m assessment integrity",
+      "status": "PASS",
+      "detail": "territorial_assessment_demo_01_v01_125m.gpkg"
+    },
+    {
+      "check": "125m validation integrity",
+      "status": "PASS",
+      "detail": "validation_demo_01_v01_125m.gpkg"
+    },
+    {
+      "check": "125m published assessment reproduction",
+      "status": "PASS",
+      "detail": {
+        "cells": 6648,
+        "scored": 6648,
+        "configuration_sha256": "db4ad09f57451a61e71db65b25dd3cd2f3fe158b3b32f01b58f86984d7f3896c"
+      }
+    },
+    {
+      "check": "125m robustness, baselines and zones consistency",
+      "status": "PASS",
+      "detail": {
+        "audience_priority": {
+          "top_cells": 665,
+          "zones": 98,
+          "target_overlap": 519,
+          "selected_area_m2": 10322007.118470732
+        },
+        "contact_priority": {
+          "top_cells": 665,
+          "zones": 16,
+          "target_overlap": 273,
+          "selected_area_m2": 10390625.0
+        }
+      }
+    },
+    {
+      "check": "presence 02_data_processed/ww_lisboa_base.gpkg",
+      "status": "PASS",
+      "detail": "02_data_processed/ww_lisboa_base.gpkg"
+    },
+    {
+      "check": "presence 02_data_processed/ww_lisboa_osm_tm06.gpkg",
+      "status": "PASS",
+      "detail": "02_data_processed/ww_lisboa_osm_tm06.gpkg"
+    },
+    {
+      "check": "presence 02_data_processed/ww_lisboa_functional.gpkg",
+      "status": "PASS",
+      "detail": "02_data_processed/ww_lisboa_functional.gpkg"
+    },
+    {
+      "check": "presence 09_qgis/wherewhy_lisboa_v01.qgz",
+      "status": "PASS",
+      "detail": "09_qgis/wherewhy_lisboa_v01.qgz"
+    },
+    {
+      "check": "presence 08_documentation/qa_indicator_library_v01.csv",
+      "status": "PASS",
+      "detail": "08_documentation/qa_indicator_library_v01.csv"
+    },
+    {
+      "check": "presence 08_documentation/ww_functional_taxonomy_v01.csv",
+      "status": "PASS",
+      "detail": "08_documentation/ww_functional_taxonomy_v01.csv"
+    },
+    {
+      "check": "presence 08_documentation/data_catalogue.csv",
+      "status": "PASS",
+      "detail": "08_documentation/data_catalogue.csv"
+    },
+    {
+      "check": "script reproject_osm_tm06.py",
+      "status": "PASS",
+      "detail": {
+        "path": "07_scripts\\reproject_osm_tm06.py",
+        "sha256": "c72567f51eaa855591bb8b2a53ed7488a9d5bb7431381d5266b30b1c402a57eb"
+      }
+    },
+    {
+      "check": "script build_functional_presence_v01.py",
+      "status": "PASS",
+      "detail": {
+        "path": "07_scripts\\build_functional_presence_v01.py",
+        "sha256": "cf3b1cfa04ac127389f3446be09e9aba524400c06159d630c80278995cd968c3"
+      }
+    },
+    {
+      "check": "script build_functional_context_v01.py",
+      "status": "PASS",
+      "detail": {
+        "path": "07_scripts\\build_functional_context_v01.py",
+        "sha256": "5342ba562cf46efd072662863e9672a616fa3a469f33df8e1097291aa43a961f"
+      }
+    },
+    {
+      "check": "script build_mobility_accessibility_v01.py",
+      "status": "PASS",
+      "detail": {
+        "path": "07_scripts\\build_mobility_accessibility_v01.py",
+        "sha256": "76bf8abfe21becdd7460e17fe1b57eb9641729444917ace8d1f560acdd7989ac"
+      }
+    },
+    {
+      "check": "script build_territorial_morphology_v01.py",
+      "status": "PASS",
+      "detail": {
+        "path": "07_scripts\\build_territorial_morphology_v01.py",
+        "sha256": "0ff111362ccc83a78046400138ebd78bce48bd552b459b0f8c3260cf148168aa"
+      }
+    },
+    {
+      "check": "script build_indicator_library_v01.py",
+      "status": "PASS",
+      "detail": {
+        "path": "07_scripts\\build_indicator_library_v01.py",
+        "sha256": "ee6563d0326432b95ea1a5134e98e4f1f33bf89bdff862d862d1b6e048ec3db2"
+      }
+    },
+    {
+      "check": "script run_territorial_assessment_v01.py",
+      "status": "PASS",
+      "detail": {
+        "path": "07_scripts\\run_territorial_assessment_v01.py",
+        "sha256": "30c507852fba5c55d26cff204f063a4a076f4450ee15293a135054fee30c6937"
+      }
+    },
+    {
+      "check": "script explore_assessment_weights_v02.py",
+      "status": "PASS",
+      "detail": {
+        "path": "07_scripts\\explore_assessment_weights_v02.py",
+        "sha256": "e07df3698d1194e7a2850144b59a3a03eed011df6ec4ab9617f449dfa8febeeb"
+      }
+    },
+    {
+      "check": "script validate_assessment_demo_v01.py",
+      "status": "PASS",
+      "detail": {
+        "path": "07_scripts\\validate_assessment_demo_v01.py",
+        "sha256": "fa25c55f58a08a745b16a086e19adbc5e426049fcea548b3a33cc464c3f02634"
+      }
+    },
+    {
+      "check": "script territory_profile_v01.py",
+      "status": "PASS",
+      "detail": {
+        "path": "07_scripts\\territory_profile_v01.py",
+        "sha256": "45c1c247abd7358a2af55f9c10e38d5c1a0fe609af3d1d1c135a7a079e4c6b57"
+      }
+    },
+    {
+      "check": "script inspect_model_files_v01.py",
+      "status": "PASS",
+      "detail": {
+        "path": "07_scripts\\inspect_model_files_v01.py",
+        "sha256": "fc9be9ede617fe4cc3eb5c38832b80039ace81f9f444b21a5786929f9217c9a4"
+      }
+    },
+    {
+      "check": "script wherewhy_workspace_v01.py",
+      "status": "PASS",
+      "detail": {
+        "path": "07_scripts\\wherewhy_workspace_v01.py",
+        "sha256": "a46cb5d5f407d5861a7653ecd77cfa38ea9989b359e5864b9db0ad9642b3fcee"
+      }
+    },
+    {
+      "check": "script campaign_store_v01.py",
+      "status": "PASS",
+      "detail": {
+        "path": "07_scripts\\campaign_store_v01.py",
+        "sha256": "7c96f8c28d8b49284d5488058e4a21698be3546b2e2cba006f99cc482a5a32f0"
+      }
+    },
+    {
+      "check": "script campaign_editor_v01.py",
+      "status": "PASS",
+      "detail": {
+        "path": "07_scripts\\campaign_editor_v01.py",
+        "sha256": "5c491dc679c8d3abbb8fdb2f56b18589dccade2420fb9d5d8b10809ec4eaed4c"
+      }
+    },
+    {
+      "check": "territorial profile — registered grid contents",
+      "status": "PASS",
+      "detail": {
+        "profile_sha256": "0164d24b9a927d9ae0e2c292212f4a1600f58fdcb67ee7a1a8bae5187f042476",
+        "grids": {
+          "125": {
+            "layer": "indicator_library_grid_125m_v01",
+            "crs": "EPSG:3763",
+            "cell_count": 6648,
+            "content_sha256": "d6806cb1c6679f716a2269a49d2b3bdcb6424f0c59fa5fbfa1b768699a194916"
+          },
+          "250": {
+            "layer": "indicator_library_grid_250m_v01",
+            "crs": "EPSG:3763",
+            "cell_count": 1728,
+            "content_sha256": "a38f3a9f8246c288bbd92b1327fe0ec4425a582472536a9c10e07b5f50107e7f"
+          }
+        }
+      }
+    }
+  ],
+  "counts": {
+    "PASS": 35
+  },
+  "limitations": [
+    "Checks stored attributes, identifiers, CRS/geometry presence, SQLite integrity and selected consistency conditions; not independent full spatial recalculation or sensitivity rerun.",
+    "Does not validate UI, external commercial efficacy, data licensing or full new-city reproducibility.",
+    "No automatic release approval; manual explorer and restore tests remain."
+  ]
+}

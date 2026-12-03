@@ -1,0 +1,58 @@
+﻿resolution_m,metric,value,notes
+municipality,study_area_m2,100054323.71632954,
+context,osm_buildings_records,80637,
+context,building_type_unspecified_records,43091,
+context,osm_landuse_records,7293,
+context,osm_water_records,462,
+municipality,building_footprint_area_m2,16382967.812594557,Union of source polygons clipped to study_area
+municipality,land_residential_area_m2,29411952.445057493,Union of source polygons clipped to study_area
+municipality,land_commercial_retail_area_m2,2932837.9876753753,Union of source polygons clipped to study_area
+municipality,land_industrial_area_m2,2845396.0903975726,Union of source polygons clipped to study_area
+municipality,land_green_recreation_area_m2,21129202.724698134,Union of source polygons clipped to study_area
+municipality,land_agriculture_area_m2,1085309.059668275,Union of source polygons clipped to study_area
+municipality,land_military_area_m2,1240326.265821025,Union of source polygons clipped to study_area
+municipality,land_cemetery_area_m2,835926.6275566395,Union of source polygons clipped to study_area
+municipality,land_landfill_area_m2,239839.82708545646,Union of source polygons clipped to study_area
+municipality,land_mapped_area_m2,56414431.52524622,Union of source polygons clipped to study_area
+municipality,water_open_area_m2,555650.5390221656,Union of source polygons clipped to study_area
+municipality,wetland_area_m2,179454.0317410223,Union of source polygons clipped to study_area
+250,grid_count,1728,
+250,grid_area_m2,100054323.7163307,
+250,building_footprint_area_m2,16382967.81259456,Municipal reference=16382967.812594557; difference=3.725290298461914e-09
+250,land_residential_area_m2,29411952.445057567,Municipal reference=29411952.445057493; difference=7.450580596923828e-08
+250,land_commercial_retail_area_m2,2932837.9876753045,Municipal reference=2932837.9876753753; difference=-7.078051567077637e-08
+250,land_industrial_area_m2,2845396.0903975395,Municipal reference=2845396.0903975726; difference=-3.306195139884949e-08
+250,land_green_recreation_area_m2,21129202.72469817,Municipal reference=21129202.724698134; difference=3.725290298461914e-08
+250,land_agriculture_area_m2,1085309.0596682827,Municipal reference=1085309.059668275; difference=7.683411240577698e-09
+250,land_military_area_m2,1240326.2658210115,Municipal reference=1240326.265821025; difference=-1.3504177331924438e-08
+250,land_cemetery_area_m2,835926.6275566312,Municipal reference=835926.6275566395; difference=-8.265487849712372e-09
+250,land_landfill_area_m2,239839.82708543085,Municipal reference=239839.82708545646; difference=-2.561137080192566e-08
+250,land_mapped_area_m2,56414431.52524608,Municipal reference=56414431.52524622; difference=-1.4156103134155273e-07
+250,water_open_area_m2,555650.5390221707,Municipal reference=555650.5390221656; difference=5.122274160385132e-09
+250,wetland_area_m2,179454.03174100711,Municipal reference=179454.0317410223; difference=-1.5192199498414993e-08
+125,grid_count,6648,
+125,grid_area_m2,100054323.71633066,
+125,building_footprint_area_m2,16382967.81259459,Municipal reference=16382967.812594557; difference=3.3527612686157227e-08
+125,land_residential_area_m2,29411952.44505759,Municipal reference=29411952.445057493; difference=9.685754776000977e-08
+125,land_commercial_retail_area_m2,2932837.987675295,Municipal reference=2932837.9876753753; difference=-8.009374141693115e-08
+125,land_industrial_area_m2,2845396.0903975517,Municipal reference=2845396.0903975726; difference=-2.0954757928848267e-08
+125,land_green_recreation_area_m2,21129202.72469807,Municipal reference=21129202.724698134; difference=-6.332993507385254e-08
+125,land_agriculture_area_m2,1085309.0596682723,Municipal reference=1085309.059668275; difference=-2.7939677238464355e-09
+125,land_military_area_m2,1240326.265821036,Municipal reference=1240326.265821025; difference=1.0943040251731873e-08
+125,land_cemetery_area_m2,835926.6275566261,Municipal reference=835926.6275566395; difference=-1.3387762010097504e-08
+125,land_landfill_area_m2,239839.8270854298,Municipal reference=239839.82708545646; difference=-2.6659108698368073e-08
+125,land_mapped_area_m2,56414431.52524606,Municipal reference=56414431.52524622; difference=-1.564621925354004e-07
+125,water_open_area_m2,555650.5390221737,Municipal reference=555650.5390221656; difference=8.149072527885437e-09
+125,wetland_area_m2,179454.0317410039,Municipal reference=179454.0317410223; difference=-1.83936208486557e-08
+cross_resolution,building_footprint_difference_m2,-2.9802322387695312e-08,
+cross_resolution,land_residential_difference_m2,-2.2351741790771484e-08,
+cross_resolution,land_commercial_retail_difference_m2,9.313225746154785e-09,
+cross_resolution,land_industrial_difference_m2,-1.210719347000122e-08,
+cross_resolution,land_green_recreation_difference_m2,1.0058283805847168e-07,
+cross_resolution,land_agriculture_difference_m2,1.0477378964424133e-08,
+cross_resolution,land_military_difference_m2,-2.444721758365631e-08,
+cross_resolution,land_cemetery_difference_m2,5.122274160385132e-09,
+cross_resolution,land_landfill_difference_m2,1.0477378964424133e-09,
+cross_resolution,land_mapped_difference_m2,1.4901161193847656e-08,
+cross_resolution,water_open_difference_m2,-3.026798367500305e-09,
+cross_resolution,wetland_difference_m2,3.2014213502407074e-09,

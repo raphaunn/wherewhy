@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "study_area": "Lisboa",
+  "library": "03_indicators/ww_lisboa_indicator_library.gpkg",
+  "catalogue": "08_documentation/indicator_catalogue_v01.csv",
+  "catalogue_sha256": "a100b4293d87a68e1876c41b076a85e4fa49bf4880d7d45d6fdeb322e0ddad7a",
+  "indicator_count": 337,
+  "grids": {
+    "125": {
+      "layer": "indicator_library_grid_125m_v01",
+      "crs": "EPSG:3763",
+      "cell_count": 6648,
+      "content_sha256": "d6806cb1c6679f716a2269a49d2b3bdcb6424f0c59fa5fbfa1b768699a194916"
+    },
+    "250": {
+      "layer": "indicator_library_grid_250m_v01",
+      "crs": "EPSG:3763",
+      "cell_count": 1728,
+      "content_sha256": "a38f3a9f8246c288bbd92b1327fe0ec4425a582472536a9c10e07b5f50107e7f"
+    }
+  },
+  "content_hash_method": "ordered grid_id, area, sorted catalogue fields and GeoPackage geometry bytes; SHA256"
+}
