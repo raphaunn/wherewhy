@@ -1,0 +1,46 @@
+# Root: explicit allowlist
+/*
+!/.gitignore
+!/README.md
+!/07_scripts/
+!/08_documentation/
+!/05_scenarios/
+!/09_qgis/
+
+# Registered territorial contract
+!/03_indicators/
+/03_indicators/*
+!/03_indicators/territory_profile_v01.json
+
+# Published demonstrator manifests
+!/04_models/
+/04_models/*
+!/04_models/manifest_demo_01_v01_125m.json
+!/04_models/manifest_demo_01_v01_250m.json
+
+# Geospatial databases and large data
+*.gpkg
+*.gpkg-wal
+*.gpkg-shm
+*.sqlite
+*.zip
+*.7z
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.qgz~
+*.qgs~
+*.qgs.bak
+*.log
+
+# Credentials and local settings
+.env
+.env.*
+*.pem
+*.key
