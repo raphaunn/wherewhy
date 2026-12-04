@@ -1,0 +1,19 @@
+﻿check_id,check,expected,observed,status
+D01-MATH-01,increasing_saturation,"[0, 0, 0.5, 1, 1]","[0.0, 0.0, 0.5, 1.0, 1.0]",PASS
+D01-MATH-02,decreasing_saturation,"[1, 1, 0.5, 0, 0]","[1.0, 1.0, 0.5, 0.0, 0.0]",PASS
+D01-MATH-03,Reversed breakpoints,Invalid breakpoints,Invalid breakpoints,PASS
+D01-MATH-04,Nonfinite input,Invalid raw value,Invalid raw value,PASS
+D01-MATH-05,Null input,None,None,PASS
+D01-MATH-06,Actual demo catalogue validation,4,4,PASS
+D01-MATH-07,audience_fit,0.5,0.5,PASS
+D01-MATH-08,contact_opportunity,0.75,0.75,PASS
+D01-MATH-09,score_audience_priority,0.5875,0.5874999999999999,PASS
+D01-MATH-10,score_contact_priority,0.6625,0.6625000000000001,PASS
+D01-MATH-11,Stored dimension contributions sum: audience_priority,0.5874999999999999,0.5874999999999999,PASS
+D01-MATH-12,Stored dimension contributions sum: contact_priority,0.6625000000000001,0.6625000000000001,PASS
+D01-MATH-13,Missing contact criterion,"[0.5, None, None, None, 'unscored_missing_criterion']","[0.5, None, None, None, 'unscored_missing_criterion']",PASS
+D01-MATH-14,Valid zero contact criterion,"[0.5, 0.5, 0.5, 'scored']","[0.5, 0.5, 0.5, 'scored']",PASS
+D01-MATH-15,Duplicate criterion,Repeated indicator; avoid implicit double weighting in v1,Repeated indicator; avoid implicit double weighting in v1,PASS
+D01-MATH-16,Non-normalized weights,Weights must sum to 1,Weights must sum to 1,PASS
+D01-MATH-17,Modality B,Only modality A schema v1 supported,Only modality A schema v1 supported,PASS
+D01-MATH-18,Hard constraint,Hard constraints and verified feasibility not yet implemented; no silent ignoring,Hard constraints and verified feasibility not yet implemented; no silent ignoring,PASS

@@ -1,0 +1,5 @@
+﻿chapter_id,file,decision_ids,procedure_ids,deferred_ids,status,evidence
+D01.01,01_decision_problem.md,DEC-01; DEC-02; DEC-03; DEC-05; DEC-07,PROC-MOD-01; PROC-MOD-02; PROC-XFER-01,DEF-11,Conceptual specification drafted; operational form pending D05,EVID-01; EVID-04; EVID-05; EVID-06; R01
+D01.02,02_assessment_modalities.md,DEC-01; DEC-03,PROC-MOD-01; PROC-XFER-01,DEF-06; DEF-08,Modality boundary drafted; B not implemented,EVID-01; EVID-05; EVID-06; EVID-08
+D01.03,03_territorial_evidence.md,DEC-02; DEC-03; DEC-05,PROC-DEM-01; PROC-FUNC-03; PROC-FUNC-04; PROC-MOB-01; PROC-MOD-01,DEF-01; DEF-02; DEF-03; DEF-04; DEF-05,Evidence semantics drafted; exact spatial calculations and individual fields pending,EVID-01; EVID-05; EVID-06; R02
+D01.04,04_decision_architecture.md,DEC-03; DEC-05; DEC-06; DEC-07,PROC-MOD-01; PROC-MOD-02; PROC-VAL-01,DEF-06; DEF-07; DEF-09,Equations drafted; 18 pure evaluator checks PASS; spatial QA not rerun,EVID-01; EVID-05; EVID-06; R03
