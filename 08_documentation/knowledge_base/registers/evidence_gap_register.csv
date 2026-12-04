@@ -1,0 +1,13 @@
+﻿gap_id,topic,issue,document,resolution,status
+GAP-01,Full historical transcript,Search and available conversation context are partial; some early manual tool parameters not yet recovered,D02; D03,"Use exact saved expressions, schema, QA and further targeted historical retrieval; mark reconstructed steps",Open
+GAP-02,Post-clean full filesystem inventory,140-file snapshot predates cleanup; final ZIP selected 72 files,D00; D03,Optional final inventory from recovered release; do not infer missing files from ZIP,Open
+GAP-03,Raw source provenance,"Source dates, checksums of large files, exact downloads/licensing incomplete",D02,Verify original files and official provider terms; do not substitute current downloads for archived snapshots,Open
+GAP-04,Independent geometry/rebuild test,Final source package excludes full raw/processed GPKGs,D02; D03; D04,Inspect archived release where needed; fresh independent reconstruction later,Open
+GAP-05,Structured acceptance bundle,Historical architecture inventory records result; bundle not in final ZIP,D04,Use snapshot as evidence; optionally obtain archived JSON/CSV,Open
+GAP-06,Release restore and remote GitHub tag,Operator reports readiness; no copied-root audit output or commit/tag/hash supplied,D03,"Record actual copied-root checks, commit SHA/tag and external backup SHA when available",Open
+GAP-07,Stale data catalogue,Original catalogue still lists OSM reprojection pending and CML layers missing,D02,Maintain original evidence; publish reconciled source register with dates/licenses verified separately,Open
+GAP-08,Education layer CRS,Pre-clean inventory records EPSG:4326; not current metric input,D02; D03,"Document exception; transform before metric integration, not merely assign CRS",Known exception; no change
+GAP-09,Baseline NULL rendering,"Final baseline QML has four binary rules, no explicit NULL rule",D03; D05,Document missing-state behavior; revisit if applied to unscored cells,Known limitation; no change
+GAP-10,Exact census attribute spellings,Historical summaries may use inconsistent age field names; inventory and SQL/schema authoritative,D02; D03,"Use N_INDIVIDUOS_0_14, N_INDIVIDUOS_15_24, N_INDIVIDUOS_25_64, N_INDIVIDUOS_65_OU_MAIS from snapshot; verify original source",Reconciled spelling from schema
+GAP-11,Reference values vs measured output,"Reference QA files may be expected values, not rerun results",D04,Label evidence type and compare actual QA against references,Open
+GAP-12,External scientific references,Not yet systematically reviewed in this phase,D01; D02; D04,Use original sources and distinguish later support from contemporaneous rationale,Open

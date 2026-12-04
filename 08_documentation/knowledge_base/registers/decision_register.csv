@@ -1,0 +1,14 @@
+﻿decision_id,decision,scope,status,document,evidence
+DEC-01,Modality A open territorial assessment; B only compatible commercially eligible options,Method,Implemented A only; B deferred,D01; D05,Strategic documents; technical prompt; engine validate()
+DEC-02,"Residential, functional and temporal geographies are distinct",Method,Residential and mapped functional proxies implemented; temporal deferred,D01,Technical prompt; catalogue
+DEC-03,Audience Fit and Contact Opportunity separate; feasibility not assessed,Method,Implemented,D01; D05,Engine evaluate()/validate(); manifest
+DEC-04,"Use 125 m operationally, retain 250 m comparison",Pilot,Reported decision; not proof of better accuracy,D01; D04,History; profile
+DEC-05,"No score for missing criterion, no implicit duplicate indicator",Engine,Implemented,D01; D05,Engine validate()/strict_sum()
+DEC-06,Expert immutable reference; bounded exploratory factors; reset,Engine,Implemented,D03; D05,Explorer; store; current manual
+DEC-07,Only increasing/decreasing saturation and additive weights,Engine,Implemented subset,D01; D05,Engine preference()/evaluate()
+DEC-08,Use GeoPackage and QGIS; defer PostGIS/WebGIS,Architecture,Implemented local workflow,D03,Technical prompt; final scripts
+DEC-09,"Maintain separate raw, prepared, indicator and model layers",Architecture,Implemented,D02; D03,Inventory
+DEC-10,"Preserve reference demo in legacy layout, new campaigns managed",Architecture,Implemented,D03,campaign_store_v01.py
+DEC-11,Archive structured acceptance; delete test1,Release,Operator reported,D03; D04,Chat 2026-12-03; snapshot
+DEC-12,GitHub private source versioning; external full backups,Release,Workflow agreed; actual remote tag and recovery not inspected,D03,Chat 2026-12-03
+DEC-13,Markdown canonical; Notion mirror; PDF consolidated publication,Documentation,Agreed 2026-12-04,D00,Current discussion
